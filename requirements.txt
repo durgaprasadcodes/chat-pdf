@@ -1,0 +1,25 @@
+# Core FastAPI Backend
+fastapi
+uvicorn
+sqlalchemy
+alembic
+python-dotenv
+
+# Authentication
+slowapi
+authlib
+pwdlib[argon2]
+python-multipart
+python-jose[cryptography]
+
+# Validation
+pydantic
+pydantic[email]
+
+# Database 
+psycopg2-binary>=3.2
+asyncpg
+
+# Cache / OTP
+upstash-redis
+requests
