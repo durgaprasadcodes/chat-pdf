@@ -19,6 +19,8 @@ pydantic[email]
 # Database 
 psycopg2-binary
 asyncpg
+pgvector
+langchain-postgres
 
 # Cache / OTP
 upstash-redis
